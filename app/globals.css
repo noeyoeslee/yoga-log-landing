@@ -1,0 +1,345 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #faf8f5;
+  color: #222;
+  font-family: Pretendard, sans-serif;
+}
+
+.container {
+  width: min(1200px, 90%);
+  margin: auto;
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  background: white;
+  border-bottom: 1px solid #eee;
+}
+
+.navbar .container {
+  height: 72px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hero {
+  padding: 120px 0;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.hero h1 {
+  font-size: 72px;
+  line-height: 1.2;
+}
+
+.hero p {
+  margin-top: 24px;
+  color: #666;
+}
+
+.primary-btn {
+  margin-top: 32px;
+  padding: 16px 28px;
+  border: none;
+  border-radius: 999px;
+  background: #7d8f6f;
+  color: white;
+}
+
+.phone {
+  display: flex;
+  justify-content: center;
+}
+
+.phone-screen {
+  width: 320px;
+  height: 640px;
+  border-radius: 40px;
+  background: white;
+  padding: 32px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+}
+
+.progress {
+  height: 12px;
+  background: #eee;
+  border-radius: 999px;
+  margin: 16px 0;
+}
+
+.progress div {
+  width: 70%;
+  height: 100%;
+  background: #7d8f6f;
+  border-radius: 999px;
+}
+
+.section {
+  padding: 120px 0;
+}
+
+.grid-4 {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.card,
+.feature-card {
+  background: white;
+  border-radius: 24px;
+  padding: 32px;
+}
+
+.light {
+  background: #f3f1eb;
+}
+
+.survey {
+  padding: 140px 0;
+  text-align: center;
+}
+
+.survey a {
+  display: inline-block;
+  margin-top: 24px;
+  background: #7d8f6f;
+  color: white;
+  padding: 16px 32px;
+  border-radius: 999px;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.nav-menu a {
+  position: relative;
+  text-decoration: none;
+  color: #444;
+  font-size: 15px;
+  font-weight: 500;
+  transition: all 0.25s ease;
+}
+
+/* 호버 시 색상 */
+.nav-menu a:hover {
+  color: #7d8f6f;
+}
+
+/* 밑줄 애니메이션 */
+.nav-menu a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+
+  width: 0;
+  height: 2px;
+
+  background: #7d8f6f;
+  transition: width 0.25s ease;
+}
+
+.nav-menu a:hover::after {
+  width: 100%;
+}
+
+.join-btn {
+  border: none;
+  background: #7d8f6f;
+  color: white;
+
+  padding: 12px 24px;
+  border-radius: 999px;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: all 0.25s ease;
+
+  box-shadow: 0 8px 20px rgba(125, 143, 111, 0.2);
+}
+
+.join-btn:hover {
+  transform: translateY(-2px);
+  background: #6c7d60;
+  box-shadow: 0 12px 24px rgba(125, 143, 111, 0.3);
+}
+
+.join-btn:active {
+  transform: translateY(0);
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.section-title span {
+  color: #7d8f6f;
+  font-weight: 600;
+}
+
+.section-title h2 {
+  margin-top: 12px;
+  font-size: 42px;
+}
+
+.faq-section {
+  padding: 100px 20px;
+  background: linear-gradient(180deg, #f7f9f8, #ffffff);
+  font-family: "Pretendard", sans-serif;
+}
+
+.section-title span {
+  font-size: 14px;
+  color: #7a8a7e;
+  letter-spacing: 2px;
+}
+
+.section-title h2 {
+  font-size: 32px;
+  margin-top: 8px;
+  color: #2f3b33;
+}
+
+.faq-list {
+  max-width: 720px;
+  margin: 60px auto 0;
+}
+
+.faq-item {
+  border-bottom: 1px solid #e7ebe8;
+  padding: 18px 0;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.faq-question {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.faq-question h3 {
+  font-size: 18px;
+  color: #2f3b33;
+  font-weight: 500;
+}
+
+.icon {
+  font-size: 22px;
+  color: #7a8a7e;
+  transition: 0.3s;
+}
+
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: all 0.4s ease;
+  padding-right: 10px;
+}
+
+.faq-answer p {
+  margin-top: 12px;
+  color: #5f6b63;
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+/* OPEN 상태 */
+.faq-item.open .faq-answer {
+  max-height: 200px;
+  opacity: 1;
+}
+
+.faq-item.open .icon {
+  transform: rotate(180deg);
+}
+
+.toast {
+  position: fixed;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(47, 59, 51, 0.95);
+  color: #fff;
+  padding: 14px 18px;
+  border-radius: 14px;
+  font-size: 14px;
+  line-height: 1.4;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  animation: fadeUp 0.4s ease;
+}
+
+.survey-box {
+  margin-top: 20px;
+  padding: 16px;
+  background: #f7f9f8;
+  border-radius: 16px;
+}
+
+.survey-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.survey-options button {
+  padding: 8px 12px;
+  border-radius: 999px;
+  border: 1px solid #dfe5e0;
+  background: white;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.survey-options button:hover {
+  background: #e9f2ec;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateX(-50%) translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .grid-4 {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 42px;
+  }
+}
